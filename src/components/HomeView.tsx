@@ -97,7 +97,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <div className="lg:col-span-6 relative min-h-[260px] lg:min-h-[380px] bg-sky-50 dark:bg-slate-800">
             {!heroImgError ? (
               <img
-                src="/src/assets/images/hero_kelas3_ipas_1796813387961.jpg"
+                src="./src/assets/images/hero_kelas3_ipas_1796813387961.jpg"
                 alt="Siswa kelas 3 SD belajar IPAS bersama di sudut sains sekolah mengamati kupu-kupu dan tanaman tomat"
                 referrerPolicy="no-referrer"
                 onError={() => setHeroImgError(true)}

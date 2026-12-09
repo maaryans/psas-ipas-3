@@ -79,7 +79,7 @@ export const BABS: BabCurriculum[] = [
     keywords: ['Lingkungan', 'otak', 'pancaindra', 'perawatan', 'perlindungan', 'stimulus'],
     apersepsi:
       'Pernahkah kamu berpikir bagaimana tubuh kita bisa bergerak, bernapas, dan tumbuh setiap hari? Saat berlari, tangan dan kaki bekerja sama. Bahkan ketika tidur, tubuh kita tetap bekerja agar kita tetap sehat.',
-    imagePath: '/src/assets/images/bab1_keajaiban_tubuh_1796813388200.jpg',
+    imagePath: './src/assets/images/bab1_keajaiban_tubuh_1796813388200.jpg',
     imageAlt: 'Ilustrasi kelima pancaindra anak SD di taman: mencium bunga, mendengar burung, mengecap mangga, meraba daun, dan mengamati serangga.',
     accentColor: 'sky',
     sourcePagesNote: 'Sumber: Modul IPAS Hal. 2 (Pembuka), Hal. 12–14 (UK 1), Hal. 32–33 (UTS)',
@@ -101,7 +101,7 @@ export const BABS: BabCurriculum[] = [
     keywords: ['Budaya', 'kebiasaan', 'keluarga', 'perubahan', 'sejarah', 'tradisi'],
     apersepsi:
       'Apakah kamu pernah mendengar kisah masa kecil orang tua atau kakek dan nenekmu? Kisah tentang kehidupan keluarga di masa lampau disebut sebagai sejarah keluarga.',
-    imagePath: '/src/assets/images/bab2_dahulu_kini_1796813388713.jpg',
+    imagePath: './src/assets/images/bab2_dahulu_kini_1796813388713.jpg',
     imageAlt: 'Ilustrasi rumah panggung dan cerita nenek pada masa lalu berdampingan dengan anak belajar memakai buku dan tablet masa kini.',
     accentColor: 'amber',
     sourcePagesNote: 'Sumber: Modul IPAS Hal. 16 (Pembuka), Hal. 28–30 (UK 2), Hal. 32–33 (UTS)',
@@ -123,7 +123,7 @@ export const BABS: BabCurriculum[] = [
     keywords: ['Keluarga', 'peran', 'perkembangan', 'pertumbuhan', 'rumah', 'tanggung jawab'],
     apersepsi:
       'Saat masih bayi, kita belum bisa berjalan atau berbicara. Seiring bertambah umur, kita belajar duduk, berjalan, berbicara, dan bersekolah. Pertumbuhan adalah perubahan pada tubuh, sedangkan perkembangan adalah peningkatan kemampuan.',
-    imagePath: '/src/assets/images/bab3_peduli_berbagi_1796813389229.jpg',
+    imagePath: './src/assets/images/bab3_peduli_berbagi_1796813389229.jpg',
     imageAlt: 'Ilustrasi keluarga bekerja sama merapikan rumah, menyiram tanaman, dan kakak membantu adik belajar.',
     accentColor: 'emerald',
     sourcePagesNote: 'Sumber: Modul IPAS Hal. 34 (Pembuka), Hal. 42–44 (Latihan & UK 3), Hal. 61–63 (UAS)',
@@ -145,7 +145,7 @@ export const BABS: BabCurriculum[] = [
     keywords: ['Hewan', 'lingkungan', 'metamorfosis', 'pelestarian', 'siklus', 'tumbuhan'],
     apersepsi:
       'Pernahkah kamu melihat ulat yang berubah menjadi kupu-kupu atau biji kecil yang tumbuh menjadi tanaman besar? Perubahan tersebut merupakan bagian dari siklus hidup makhluk hidup yang berlangsung terus-menerus.',
-    imagePath: '/src/assets/images/bab4_siklus_hidup_1796813389645.jpg',
+    imagePath: './src/assets/images/bab4_siklus_hidup_1796813389645.jpg',
     imageAlt: 'Ilustrasi siklus hidup kupu-kupu dari telur hingga kupu-kupu dewasa bersama tanaman tomat yang berbunga kuning dan berbuah merah.',
     accentColor: 'teal',
     sourcePagesNote: 'Sumber: Modul IPAS Hal. 46 (Pembuka), Hal. 57–59 (Latihan & UK 4), Hal. 61–63 (UAS)',

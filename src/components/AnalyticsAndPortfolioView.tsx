@@ -527,9 +527,9 @@ export const AnalyticsAndPortfolioView: React.FC<AnalyticsAndPortfolioViewProps>
             </h2>
             <ol className="list-decimal pl-5 space-y-2 text-sm text-slate-700 dark:text-slate-300">
               <li>Aplikasi ini bersifat 100% statis (React + Vite + Tailwind CSS), tanpa server backend atau API key berbayar.</li>
-              <li>Untuk menjalankan lokal: <code className="font-mono-num text-xs bg-slate-100 px-1.5 py-0.5 rounded dark:bg-slate-800">npm install &amp;&amp; npm run dev</code>.</li>
-              <li>Untuk membangun berkas siap deploy: <code className="font-mono-num text-xs bg-slate-100 px-1.5 py-0.5 rounded dark:bg-slate-800">npm run build</code> (menghasilkan folder <code className="font-mono-num text-xs">dist/</code>).</li>
-              <li>Jika dihosting di sub-path GitHub Pages (misal <code className="font-mono-num text-xs">username.github.io/nama-repo/</code>), atur <code className="font-mono-num text-xs">base: &apos;./&apos;</code> pada <code className="font-mono-num text-xs">vite.config.ts</code> lalu unggah isi folder <code className="font-mono-num text-xs">dist/</code> ke branch <code className="font-mono-num text-xs">gh-pages</code>.</li>
+              <li>Konfigurasi <code className="font-mono-num text-xs bg-slate-100 px-1.5 py-0.5 rounded dark:bg-slate-800">base: &apos;./&apos;</code> pada <code className="font-mono-num text-xs">vite.config.ts</code> dan workflow <code className="font-mono-num text-xs">.github/workflows/deploy.yml</code> sudah disiapkan agar otomatis tampil di sub-path maupun root GitHub Pages.</li>
+              <li>Pastikan di GitHub: <strong>Settings → Pages → Source</strong> dipilih <strong>GitHub Actions</strong>, lalu push ke branch <code className="font-mono-num text-xs">main</code> atau <code className="font-mono-num text-xs">master</code> (atau klik <strong>Run workflow</strong> di tab <strong>Actions</strong>).</li>
+              <li>Untuk pengembangan lokal: <code className="font-mono-num text-xs bg-slate-100 px-1.5 py-0.5 rounded dark:bg-slate-800">npm install &amp;&amp; npm run dev</code>, dan untuk build manual: <code className="font-mono-num text-xs bg-slate-100 px-1.5 py-0.5 rounded dark:bg-slate-800">npm run build</code>.</li>
               <li>Catatan arsitektur: Fitur Papan Skor dan Portofolio hanya tersimpan per perangkat/peramban pengguna karena tidak menggunakan basis data terpusat.</li>
             </ol>
             <div className="pt-2">
